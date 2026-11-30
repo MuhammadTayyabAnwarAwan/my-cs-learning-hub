@@ -1,0 +1,15 @@
+# Official documentation
+
+- [Python tutorial](https://docs.python.org/3/tutorial/classes.html)
+- [PyTorch tutorials](https://pytorch.org/tutorials/)
+- [OpenCV Python](https://docs.opencv.org/4.x/d6/d00/tutorial_py_root.html)
+- [Ultralytics](https://docs.ultralytics.com/)
+- [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/guide)
+- [spaCy](https://spacy.io/usage/spacy-101)
+- [LangChain](https://python.langchain.com/docs/introduction/) · [LangGraph](https://langchain-ai.github.io/langgraph/)
+- [Model Context Protocol](https://modelcontextprotocol.io/)
+- [Ollama](https://ollama.com/)
+- [Chroma](https://docs.trychroma.com/) · [Ragas](https://docs.ragas.io/)
+- [Anthropic API](https://docs.anthropic.com/) · [Gemini API](https://ai.google.dev/gemini-api/docs)
+- [C# / .NET](https://learn.microsoft.com/en-us/dotnet/csharp/)
+- [MySQL window functions](https://dev.mysql.com/doc/refman/8.0/en/window-functions.html)

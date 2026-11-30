@@ -1,0 +1,5 @@
+# Pin versions once the project works: pip freeze > requirements.txt
+pandas
+ragas
+sentence-transformers
+transformers

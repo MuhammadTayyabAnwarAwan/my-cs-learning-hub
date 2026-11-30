@@ -1,0 +1,4 @@
+# Pin versions once the project works: pip freeze > requirements.txt
+mediapipe
+opencv-python
+torch

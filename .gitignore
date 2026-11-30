@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+# Secrets: never commit keys
+.env
+*.env
+secrets.*
+# Data and models (document download steps instead)
+data/
+datasets-local/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+runs/
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

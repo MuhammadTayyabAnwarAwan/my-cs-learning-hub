@@ -1,0 +1,3 @@
+# Pin versions once the project works: pip freeze > requirements.txt
+opencv-python
+ultralytics

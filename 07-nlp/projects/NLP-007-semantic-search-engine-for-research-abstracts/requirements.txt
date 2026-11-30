@@ -1,0 +1,6 @@
+# Pin versions once the project works: pip freeze > requirements.txt
+chromadb
+faiss-cpu
+sentence-transformers
+streamlit
+transformers

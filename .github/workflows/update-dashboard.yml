@@ -1,0 +1,39 @@
+name: Update dashboard
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "TODAY.md"
+      - "PROGRESS.md"
+  schedule:
+    - cron: "0 0 * * *"   # daily at 05:00 PKT so "days behind" stays correct
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dashboard
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild dashboards
+        run: python scripts/update_dashboard.py
+      - name: Check repository integrity
+        run: python scripts/check_repo.py
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Update dashboard [skip ci]"
+          git push
