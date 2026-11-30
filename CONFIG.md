@@ -3,7 +3,7 @@
 Change these values and push; the dashboard follows them.
 
 ```config
-start_date: 2026-12-01        # Day 001. Dates in TODAY.md are calculated from this.
+start_date: 2026-11-30        # Day 001. Dates in TODAY.md are calculated from this.
 today_dsa_count: 1            # how many next NeetCode problems TODAY.md shows
 today_sql_count: 1            # how many next SQL problems TODAY.md shows on SQL days
 timezone_note: PKT (UTC+5)

@@ -48,10 +48,10 @@
 
 | Week | Tasks done |
 |---|---|
-| [week-01](11-daily-tracking/schedule/week-01.md) | ░░░░░░░░░░ 0/26 (0%) |
+| [week-01](11-daily-tracking/schedule/week-01.md) | ░░░░░░░░░░ 0/24 (0%) |
 | [week-02](11-daily-tracking/schedule/week-02.md) | ░░░░░░░░░░ 0/26 (0%) |
 | [week-03](11-daily-tracking/schedule/week-03.md) | ░░░░░░░░░░ 0/26 (0%) |
-| [week-04](11-daily-tracking/schedule/week-04.md) | ░░░░░░░░░░ 0/20 (0%) |
+| [week-04](11-daily-tracking/schedule/week-04.md) | ░░░░░░░░░░ 0/22 (0%) |
 | [week-05](11-daily-tracking/schedule/week-05.md) | ░░░░░░░░░░ 0/13 (0%) |
 | [week-06](11-daily-tracking/schedule/week-06.md) | ░░░░░░░░░░ 0/13 (0%) |
 | [week-07](11-daily-tracking/schedule/week-07.md) | ░░░░░░░░░░ 0/13 (0%) |

@@ -29,7 +29,7 @@ DONE = {"done", "solved", "completed"}
 
 
 def read_config() -> dict:
-    cfg = {"start_date": "2026-12-01", "today_dsa_count": "1", "today_sql_count": "1", "timezone_note": ""}
+    cfg = {"start_date": "2026-11-30", "today_dsa_count": "1", "today_sql_count": "1", "timezone_note": ""}
     text = (ROOT / "CONFIG.md").read_text(encoding="utf-8")
     block = re.search(r"```config\n(.*?)```", text, re.S)
     if block:

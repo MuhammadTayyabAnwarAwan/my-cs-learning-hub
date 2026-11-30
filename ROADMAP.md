@@ -1,6 +1,6 @@
 # 🗺️ 6-Month Roadmap (26 weeks · Day 001 → Day 182)
 
-Start: **Tue 1 Dec 2026** (change in [CONFIG.md](CONFIG.md)). Every item below is a real, linked task in [the schedule](11-daily-tracking/schedule/).
+Start: **Mon 30 Nov 2026** (change in [CONFIG.md](CONFIG.md)). Every item below is a real, linked task in [the schedule](11-daily-tracking/schedule/).
 
 ## Monthly phases
 
